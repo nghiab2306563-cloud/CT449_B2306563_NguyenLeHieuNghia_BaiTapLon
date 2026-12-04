@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+/uploads/*
+!/uploads/covers/
+tmp/
+/scripts/test-*.js
+/scripts/preview-loan-ui.js
+README.md
+/SUBMISSION.md

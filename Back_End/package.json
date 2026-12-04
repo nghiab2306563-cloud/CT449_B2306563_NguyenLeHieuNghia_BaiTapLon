@@ -1,0 +1,44 @@
+{
+  "name": "back_end",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test:auth": "node scripts/test-auth.js",
+    "test:catalog": "node scripts/test-catalog.js",
+    "test:loans": "node scripts/test-loans.js",
+    "test:statistics": "node scripts/test-statistics.js",
+    "test:profile": "node scripts/test-profile.js",
+    "test:readers": "node scripts/test-readers.js",
+    "test:rules": "node scripts/test-rules.js",
+    "test:covers": "node scripts/test-covers.js",
+    "test:registration-ui": "node scripts/test-registration-ui.js",
+    "test:loan-ui": "node scripts/test-loan-ui.js",
+    "test:book-editor": "node scripts/test-book-editor.js",
+    "test:forgot-password": "node scripts/test-forgot-password.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.4",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.12.1",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.5"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.11"
+  }
+}
